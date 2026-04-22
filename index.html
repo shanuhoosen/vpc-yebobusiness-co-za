@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Find everything you need.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter',sans-serif]},colors:{primary:'#2563eb',secondary:'#1e293b',accent:'#0ea5e9'}}}}</script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .fade-up { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <a href="#"><img src="https://www.yebobusiness.co.za/wp-content/uploads/2026/01/yebobusiness-logo.png" alt="Find everything you need." class="h-10"></a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#services" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition">Services</a>
+        <a href="#about" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition">About</a>
+        <a href="#contact" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition">Contact</a>
+        <a href="#booking" class="bg-blue-600 text-white px-5 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero" class="relative min-h-[80vh] flex items-center bg-gradient-to-br from-blue-900 via-blue-800 to-blue-950 text-white" style="padding-top:64px;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="max-w-2xl">
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">Find everything you need.</h1>
+      <p class="text-lg text-blue-100 mb-8">Compare Security Companies in Durban
+  
+
+  
+    
+      
+        
+          Company
+          Services
+          24/7
+          Armed Response
+          Contact
+        
+      
+      
+        
+        </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#booking" class="bg-white text-blue-900 px-6 py-3 rounded-xl font-semibold hover:bg-blue-50 transition">Book Appointment</a>
+        <a href="tel:0315551001" class="border border-white/30 text-white px-6 py-3 rounded-xl font-semibold hover:bg-white/10 transition"><i class="fas fa-phone mr-2"></i>031 555 1001</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <span class="text-xs font-semibold uppercase tracking-widest text-blue-600">Our Services</span>
+      <h2 class="text-3xl font-bold text-gray-900 mt-3">What We Offer</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Manufacturing</h3>
+          <p class="text-sm text-gray-500">Professional manufacturing services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Security</h3>
+          <p class="text-sm text-gray-500">Professional security services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Bars</h3>
+          <p class="text-sm text-gray-500">Professional bars services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Catering</h3>
+          <p class="text-sm text-gray-500">Professional catering services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Construction</h3>
+          <p class="text-sm text-gray-500">Professional construction services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Logistics</h3>
+          <p class="text-sm text-gray-500">Professional logistics services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Eagle Eye Security</h3>
+          <p class="text-sm text-gray-500">Professional eagle eye security services tailored to your needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">ShieldForce Protection</h3>
+          <p class="text-sm text-gray-500">Professional shieldforce protection services tailored to your needs.</p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-widest text-blue-600">About Us</span>
+        <h2 class="text-3xl font-bold text-gray-900 mt-3 mb-6">Why Choose Find everything you need.?</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">Compare Security Companies in Durban
+  
+
+  
+    
+      
+        
+          Company
+          Services
+          24/7
+          Armed Response
+          Contact
+        
+      
+      
+        
+          Durban Shield Security
+          Residential & Commercial
+          Yes
+          Yes
+          031 555 1001
+        
+        
+          Coastal Guard Solutions
+          Event & VIP Security
+          Yes
+          No
+          031 555 1002
+        
+        
+          Urban Response SA
+          </p>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex items-center gap-3"><i class="fas fa-check-circle text-blue-600"></i><span class="text-sm text-gray-700">Professional Team</span></div>
+          <div class="flex items-center gap-3"><i class="fas fa-check-circle text-blue-600"></i><span class="text-sm text-gray-700">Modern Equipment</span></div>
+          <div class="flex items-center gap-3"><i class="fas fa-check-circle text-blue-600"></i><span class="text-sm text-gray-700">Patient-Centred Care</span></div>
+          <div class="flex items-center gap-3"><i class="fas fa-check-circle text-blue-600"></i><span class="text-sm text-gray-700">Convenient Location</span></div>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 rounded-2xl p-8 text-center">
+        <div class="text-6xl mb-4"><i class="fas fa-hospital text-blue-600"></i></div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Find everything you need.</h3>
+        <p class="text-sm text-gray-500">Dedicated to your health and wellbeing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Contact -->
+
+<!-- Booking Widget -->
+<style>
+  .booking-calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 12px 0; }
+  .booking-day { padding: 8px 4px; text-align: center; border-radius: 8px; cursor: pointer; font-size: 13px; transition: all 0.2s; border: 1px solid transparent; }
+  .booking-day:hover { background: #2563eb15; border-color: #2563eb; }
+  .booking-day.selected { background: #2563eb; color: white; }
+  .booking-day.disabled { color: #d1d5db; cursor: not-allowed; }
+  .booking-day.today { font-weight: bold; border-color: #2563eb; }
+  .booking-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .booking-nav { background: none; border: none; cursor: pointer; padding: 4px 8px; font-size: 18px; color: #2563eb; }
+  .time-slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0; }
+  .time-slot { padding: 8px; text-align: center; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; font-size: 12px; transition: all 0.2s; }
+  .time-slot:hover { border-color: #2563eb; background: #2563eb10; }
+  .time-slot.selected { background: #2563eb; color: white; border-color: #2563eb; }
+  .booking-section { background: white; border-radius: 16px; padding: 28px; border: 1px solid #e2e8f0; }
+  .booking-steps { display: flex; gap: 8px; margin-bottom: 20px; }
+  .booking-step { flex: 1; text-align: center; padding: 8px; border-radius: 8px; font-size: 11px; font-weight: 600; }
+  .booking-step.active { background: #2563eb; color: white; }
+  .booking-step.done { background: #18d26e; color: white; }
+  .booking-step.pending { background: #f1f5f9; color: #94a3b8; }
+  .booking-confirmation { display: none; text-align: center; padding: 30px; }
+  .booking-confirmation.show { display: block; }
+  .booking-loading { display: none; text-align: center; padding: 30px; }
+  .booking-loading.show { display: flex; flex-direction: column; align-items: center; }
+  .booking-spinner { width: 40px; height: 40px; border: 3px solid #e2e8f0; border-top-color: #2563eb; border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .booking-error { display: none; text-align: center; padding: 20px; color: #dc2626; }
+  .booking-error.show { display: block; }
+</style>
+
+<section id="booking" class="py-20">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <span class="text-xs font-semibold uppercase tracking-widest" style="color: #2563eb;">Online Booking</span>
+      <h2 class="font-heading text-3xl font-bold mt-3 mb-2" style="color: #1e293b;">Book Your Appointment</h2>
+      <p class="text-gray-500 text-sm">Reserve your session directly below. Same-day and next-day slots are often available.</p>
+    </div>
+
+    <div class="grid md:grid-cols-5 gap-8">
+      <!-- Left: Booking Form -->
+      <div class="md:col-span-3">
+        <div class="booking-section">
+          
+          <div class="booking-steps">
+            <div class="booking-step active" id="step1-indicator">1. Service</div>
+            <div class="booking-step pending" id="step2-indicator">2. Date & Time</div>
+            <div class="booking-step pending" id="step3-indicator">3. Details</div>
+          </div>
+
+          
+
+          <!-- Step 1: Service Selection -->
+          <div id="booking-step1" >
+            <label class="block text-sm font-semibold mb-2" style="color: #1e293b;">Select Service *</label>
+            <select id="booking-service" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm mb-4" onchange="if(this.value)bookingNextStep(2)">
+              <option value="">Choose a service...</option>
+                            <option value="Manufacturing">Manufacturing</option>
+              <option value="Security">Security</option>
+              <option value="Bars">Bars</option>
+              <option value="Catering">Catering</option>
+              <option value="Construction">Construction</option>
+              <option value="Logistics">Logistics</option>
+              <option value="Eagle Eye Security">Eagle Eye Security</option>
+              <option value="ShieldForce Protection">ShieldForce Protection</option>
+              <option value="NightWatch Security">NightWatch Security</option>
+              <option value="BuildRight Projects">BuildRight Projects</option>
+
+            </select>
+          </div>
+
+          <!-- Step 2: Date & Time -->
+          <div id="booking-step2" style="display:none;">
+            <label class="block text-sm font-semibold mb-2" style="color: #1e293b;">Select Date *</label>
+            <div class="booking-header">
+              <button class="booking-nav" onclick="bookingPrevMonth()">&lt;</button>
+              <span id="booking-month-label" class="font-semibold text-sm" style="color: #1e293b;"></span>
+              <button class="booking-nav" onclick="bookingNextMonth()">&gt;</button>
+            </div>
+            <div class="booking-calendar" id="booking-calendar"></div>
+
+            <label class="block text-sm font-semibold mt-4 mb-2" style="color: #1e293b;">Select Time *</label>
+            <div class="time-slots" id="booking-times"></div>
+
+            <button onclick="bookingNextStep(3)" class="mt-4 w-full py-3 rounded-xl text-white font-semibold text-sm" style="background: #2563eb;">Continue</button>
+          </div>
+
+          <!-- Step 3: Patient Details -->
+          <div id="booking-step3" style="display:none;">
+            <form id="booking-form" onsubmit="submitBooking(event)">
+              <div class="grid grid-cols-2 gap-4 mb-4">
+                <div>
+                  <label class="block text-xs font-semibold text-gray-500 mb-1">Full Name *</label>
+                  <input type="text" name="patient_name" required class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm" placeholder="Jane Smith">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-gray-500 mb-1">Phone Number *</label>
+                  <input type="tel" name="patient_phone" required class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm" placeholder="+27 82 000 0000">
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="block text-xs font-semibold text-gray-500 mb-1">Email Address</label>
+                <input type="email" name="patient_email" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm" placeholder="jane@example.com">
+              </div>
+              <div class="mb-4">
+                <label class="block text-xs font-semibold text-gray-500 mb-1">Tell Us About Your Condition</label>
+                <textarea name="patient_notes" rows="3" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm" placeholder="Briefly describe your symptoms or the reason for your visit..."></textarea>
+              </div>
+              <button type="submit" class="w-full py-3 rounded-xl text-white font-semibold text-sm" style="background: linear-gradient(135deg, #18d26e, #0fa855);">
+                Confirm Appointment
+              </button>
+            </form>
+          </div>
+
+          <!-- Loading -->
+          <div id="booking-loading" class="booking-loading">
+            <div class="booking-spinner"></div>
+            <p class="text-gray-500 text-sm mt-4">Booking your appointment...</p>
+          </div>
+
+          <!-- Confirmation -->
+          <div id="booking-confirmation" class="booking-confirmation">
+            <div style="width:60px;height:60px;border-radius:50%;background:rgba(24,210,110,0.1);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;">
+              <i class="fas fa-check-circle text-3xl" style="color:#18d26e;"></i>
+            </div>
+            <h3 class="font-heading text-xl font-bold mb-2" style="color: #1e293b;">Appointment Confirmed!</h3>
+            <p id="booking-confirm-text" class="text-gray-500 text-sm mb-2"></p>
+            <p class="text-gray-400 text-xs mt-4">
+              <i class="fas fa-envelope mr-1"></i> You'll receive a confirmation via email shortly.
+            </p>
+            <p class="text-gray-400 text-xs mt-1">
+              <i class="fas fa-bell mr-1"></i> We'll send you a reminder before your appointment.
+            </p>
+          </div>
+
+          <!-- Error -->
+          <div id="booking-error" class="booking-error">
+            <i class="fas fa-exclamation-circle text-2xl mb-2"></i>
+            <p class="text-sm mb-3">Something went wrong. Please try again or contact us directly.</p>
+            <button onclick="bookingRetry()" class="px-4 py-2 rounded-lg text-white text-sm" style="background:#2563eb;">Try Again</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Practice Info -->
+      <div class="md:col-span-2">
+        <div class="booking-section">
+          <h3 class="font-heading font-bold text-lg mb-4" style="color: #1e293b;">Find everything you need.</h3>
+          <div class="flex items-center gap-3 mb-3"><i class="fas fa-phone text-sm" style="color:#2563eb;"></i><a href="tel:0315551001" class="text-sm" style="color:#2563eb;">031 555 1001</a></div>
+          <div class="mt-4 pt-4 border-t border-gray-100">
+            <p class="text-xs text-gray-400">
+              <i class="fas fa-shield-alt mr-1"></i> Your information is kept confidential and secure.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+var bookingState = { selectedDate: null, selectedTime: null, currentMonth: new Date().getMonth(), currentYear: new Date().getFullYear(), practitioner: '' };
+var bookingTimes = ['08:00','08:30','09:00','09:30','10:00','10:30','11:00','11:30','13:00','13:30','14:00','14:30','15:00','15:30','16:00','16:30'];
+var bookingApiBase = 'https://solid-rationally-monitor.ngrok-free.app';
+var bookingHasMultiPractitioners = false;
+
+function bookingSelectPractitioner(name) {
+  if (!name) return;
+  bookingState.practitioner = name;
+  bookingNextStep(1);
+}
+
+function bookingNextStep(step) {
+  var steps = ['booking-step0','booking-step1','booking-step2','booking-step3'];
+  steps.forEach(function(id) { var el = document.getElementById(id); if(el) el.style.display = 'none'; });
+  document.getElementById('booking-loading').className = 'booking-loading';
+  document.getElementById('booking-confirmation').className = 'booking-confirmation';
+  document.getElementById('booking-error').className = 'booking-error';
+
+  var el = document.getElementById('booking-step'+step);
+  if (el) el.style.display = 'block';
+
+  // Update step indicators
+  if (bookingHasMultiPractitioners) {
+    var s0 = document.getElementById('step0-indicator');
+    if(s0) s0.className = 'booking-step '+(step>0?'done':'active');
+    var s1 = document.getElementById('step1-indicator');
+    if(s1) s1.className = 'booking-step '+(step>1?'done':step===1?'active':'pending');
+    var s2 = document.getElementById('step2-indicator');
+    if(s2) s2.className = 'booking-step '+(step>2?'done':step===2?'active':'pending');
+    var s3 = document.getElementById('step3-indicator');
+    if(s3) s3.className = 'booking-step '+(step===3?'active':'pending');
+  } else {
+    var s1 = document.getElementById('step1-indicator');
+    if(s1) s1.className = 'booking-step '+(step>1?'done':step<=1?'active':'pending');
+    var s2 = document.getElementById('step2-indicator');
+    if(s2) s2.className = 'booking-step '+(step>2?'done':step===2?'active':'pending');
+    var s3 = document.getElementById('step3-indicator');
+    if(s3) s3.className = 'booking-step '+(step===3?'active':'pending');
+  }
+
+  if(step===2) renderCalendar();
+}
+
+function renderCalendar() {
+  var cal = document.getElementById('booking-calendar');
+  var y = bookingState.currentYear, m = bookingState.currentMonth;
+  document.getElementById('booking-month-label').textContent = new Date(y,m).toLocaleDateString('en-US',{month:'long',year:'numeric'});
+  var firstDay = new Date(y,m,1).getDay();
+  var daysInMonth = new Date(y,m+1,0).getDate();
+  var today = new Date();
+  var html = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(function(d){ return '<div style="font-size:10px;font-weight:600;color:#94a3b8;text-align:center;padding:4px;">'+d+'</div>'; }).join('');
+  for(var i=0;i<firstDay;i++) html += '<div></div>';
+  for(var d=1;d<=daysInMonth;d++) {
+    var date = new Date(y,m,d);
+    var isPast = date < new Date(today.getFullYear(),today.getMonth(),today.getDate());
+    var isSunday = date.getDay()===0;
+    var isToday = date.toDateString()===today.toDateString();
+    var isSelected = bookingState.selectedDate && bookingState.selectedDate.toDateString()===date.toDateString();
+    var cls = 'booking-day';
+    if(isPast||isSunday) cls += ' disabled';
+    if(isToday) cls += ' today';
+    if(isSelected) cls += ' selected';
+    if(isPast||isSunday) html += '<div class="'+cls+'">'+d+'</div>';
+    else html += '<div class="'+cls+'" onclick="selectDate('+y+','+m+','+d+')">'+d+'</div>';
+  }
+  cal.innerHTML = html;
+  renderTimes();
+}
+
+function selectDate(y,m,d) {
+  bookingState.selectedDate = new Date(y,m,d);
+  renderCalendar();
+}
+
+function renderTimes() {
+  var container = document.getElementById('booking-times');
+  if(!bookingState.selectedDate) { container.innerHTML = '<p class="text-xs text-gray-400 col-span-4">Select a date first</p>'; return; }
+  var d = bookingState.selectedDate;
+  var seed = d.getFullYear()*400 + d.getMonth()*32 + d.getDate();
+  container.innerHTML = bookingTimes.map(function(t,i) {
+    var hash = ((seed * 31 + i * 17) % 100);
+    var booked = hash < 30;
+    if(bookingState.selectedTime===t) {
+      return '<div class="time-slot selected" onclick="selectTime(this,\''+t+'\')">'+t+'</div>';
+    } else if(booked) {
+      return '<div class="time-slot" style="background:#fee2e2;color:#dc2626;border-color:#fecaca;cursor:not-allowed;text-decoration:line-through;opacity:0.6;" title="Booked">'+t+'</div>';
+    } else {
+      return '<div class="time-slot" onclick="selectTime(this,\''+t+'\')">'+t+'</div>';
+    }
+  }).join('');
+}
+
+function selectTime(el, time) {
+  bookingState.selectedTime = time;
+  document.querySelectorAll('.time-slot').forEach(function(s){ s.classList.remove('selected'); });
+  el.classList.add('selected');
+}
+
+function bookingPrevMonth() {
+  bookingState.currentMonth--;
+  if(bookingState.currentMonth<0) { bookingState.currentMonth=11; bookingState.currentYear--; }
+  renderCalendar();
+}
+function bookingNextMonth() {
+  bookingState.currentMonth++;
+  if(bookingState.currentMonth>11) { bookingState.currentMonth=0; bookingState.currentYear++; }
+  renderCalendar();
+}
+
+function submitBooking(e) {
+  e.preventDefault();
+  var form = e.target;
+
+  // Validate
+  if (!bookingState.selectedDate || !bookingState.selectedTime) {
+    alert('Please select a date and time for your appointment.');
+    return;
+  }
+
+  var data = {
+    domain: window.location.hostname || 'yebobusiness.co.za',
+    practitioner: bookingState.practitioner || null,
+    service: document.getElementById('booking-service').value,
+    date: (function(d){ var p=function(n){return n<10?'0'+n:n;}; return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); })(bookingState.selectedDate),
+    time: bookingState.selectedTime,
+    patient_name: form.patient_name.value,
+    patient_phone: form.patient_phone.value,
+    patient_email: form.patient_email.value || null,
+    notes: form.patient_notes.value || null,
+  };
+
+  // Show loading
+  document.getElementById('booking-step3').style.display = 'none';
+  document.getElementById('booking-loading').className = 'booking-loading show';
+
+  fetch(bookingApiBase + '/api/bookings', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data),
+  })
+  .then(function(r) { return r.json(); })
+  .then(function(result) {
+    document.getElementById('booking-loading').className = 'booking-loading';
+    if (result.success) {
+      document.getElementById('booking-confirm-text').textContent = result.confirmation;
+      document.getElementById('booking-confirmation').className = 'booking-confirmation show';
+      if (document.getElementById('step3-indicator'))
+        document.getElementById('step3-indicator').className = 'booking-step done';
+    } else {
+      document.getElementById('booking-error').className = 'booking-error show';
+    }
+  })
+  .catch(function(err) {
+    console.error('Booking error:', err);
+    document.getElementById('booking-loading').className = 'booking-loading';
+    document.getElementById('booking-error').className = 'booking-error show';
+  });
+}
+
+function bookingRetry() {
+  bookingNextStep(3);
+}
+</script>
+<section id="contact" class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <span class="text-xs font-semibold uppercase tracking-widest text-blue-600">Get In Touch</span>
+      <h2 class="text-3xl font-bold text-gray-900 mt-3">Contact Us</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12">
+      <div>
+        <form class="space-y-4"><div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;"><input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" placeholder="Full Name" class="border rounded-xl px-4 py-3 text-sm w-full">
+            <input type="tel" placeholder="Phone Number" class="border rounded-xl px-4 py-3 text-sm w-full">
+          </div>
+          <input type="email" placeholder="Email Address" class="border rounded-xl px-4 py-3 text-sm w-full">
+          <textarea placeholder="Message" rows="4" class="border rounded-xl px-4 py-3 text-sm w-full"></textarea>
+          <div style="margin-top:12px;margin-bottom:8px;"><label style="display:block;font-size:13px;font-weight:600;color:#475569;margin-bottom:4px;">Spam check: What is 8 + 3? *</label><input type="text" name="antispam_answer" required placeholder="Your answer" style="width:120px;border:1px solid #d1d5db;border-radius:8px;padding:8px 12px;font-size:14px;"></div><button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition w-full">Send Message</button>
+        </form>
+      </div>
+      <div class="space-y-6">
+        <div class="flex items-start gap-4"><div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0"><i class="fas fa-phone text-blue-600"></i></div><div><h3 class="font-semibold text-gray-900">Phone</h3><p class="text-sm text-gray-500"><a href="tel:0315551001" class="text-blue-600 hover:underline">031 555 1001</a></p></div></div>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-sm text-gray-400">&copy; 2026 Find everything you need.. All rights reserved.</p>
+      <p class="text-sm text-gray-500">Built by <a href="https://www.vantagepc.co.za" class="text-blue-400 hover:underline">Vantage Point Consulting</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold: 0.1});
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+
+<script>
+(function(){
+  var _lt=Date.now();
+  var _ans=11;
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp&&hp.value){e.preventDefault();return false;}
+      if(Date.now()-_lt<3000){e.preventDefault();alert('Please wait a moment before submitting.');return false;}
+      var ma=f.querySelector('[name="antispam_answer"]');
+      if(ma&&parseInt(ma.value)!==_ans){e.preventDefault();alert('Incorrect answer. Please try again.');ma.focus();return false;}
+    });
+  });
+})();
+</script>
+
+<!-- WhatsApp Booking Button -->
+<style>
+  #wa-booking-btn {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #25D366;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    font-size: 28px;
+    z-index: 999;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #wa-booking-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(37,211,102,0.5);
+  }
+  #wa-booking-btn svg {
+    width: 28px;
+    height: 28px;
+    fill: white;
+  }
+  #wa-booking-tooltip {
+    position: fixed;
+    bottom: 88px;
+    left: 20px;
+    background: #fff;
+    color: #333;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    z-index: 999;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  #wa-booking-btn:hover + #wa-booking-tooltip {
+    opacity: 1;
+  }
+</style>
+
+<a id="wa-booking-btn" href="https://wa.me/27315551001?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Find%20everything%20you%20need.." target="_blank" rel="noopener" aria-label="Book via WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+<div id="wa-booking-tooltip">Book via WhatsApp</div>
+
+
+<!-- AI Chatbot Widget — Powered by SmartPractice -->
+<style>
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:60px; height:60px; border-radius:50%; background:#2563eb; color:#fff; border:none; cursor:pointer; box-shadow:0 4px 20px rgba(0,0,0,0.25); font-size:26px; z-index:1000; transition:all 0.3s; }
+  #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
+  #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(380px,calc(100vw - 24px)); max-height:min(520px,calc(100vh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; transition:all 0.3s ease; }
+  #chatbot-window.open { display:flex; }
+  #chatbot-window.maximized { bottom:12px; right:12px; width:calc(100vw - 24px); max-width:700px; max-height:calc(100vh - 24px); border-radius:16px; }
+  #chatbot-window.maximized #chat-messages { max-height:calc(100vh - 220px); }
+  #chat-header { background:#2563eb; color:#fff; padding:16px 16px 12px; display:flex; align-items:flex-start; justify-content:space-between; }
+  #chat-header-text h3 { margin:0; font-size:15px; font-weight:700; }
+  #chat-header-text p { margin:3px 0 0; font-size:11px; opacity:0.7; }
+  #chat-header .status { display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:6px; }
+  #chat-header .ai-badge { display:inline-block; background:rgba(255,255,255,0.2); padding:2px 8px; border-radius:10px; font-size:9px; font-weight:600; letter-spacing:0.5px; margin-left:8px; }
+  #chat-maximize { background:none; border:none; color:rgba(255,255,255,0.7); cursor:pointer; padding:4px; font-size:16px; line-height:1; transition:color 0.2s; }
+  #chat-maximize:hover { color:#fff; }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:200px; max-height:300px; }
+  .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
+  .chat-user { background:#0ea5e9; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
+  .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:all 0.2s; white-space:nowrap; }
+  .chat-chip:hover { background:#0ea5e9; color:#fff; border-color:#0ea5e9; }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
+  #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; }
+  #chat-input::placeholder { color:#94a3b8; }
+  #chat-send { background:#0ea5e9; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send:hover { opacity:0.9; }
+  #chat-send:disabled { opacity:0.5; cursor:not-allowed; }
+</style>
+
+<button id="chatbot-btn" onclick="toggleChat()">💬</button>
+<div id="chatbot-window">
+  <div id="chat-header">
+    <div id="chat-header-text">
+      <h3><span class="status"></span>Find everything you need.<span class="ai-badge">AI</span></h3>
+      <p>AI-powered receptionist — book, cancel, or ask anything</p>
+    </div>
+    <button id="chat-maximize" onclick="toggleMaximize()" title="Expand">&#x26F6;</button>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg chat-bot">Hi! 👋 I'm the AI receptionist for Find everything you need.. I can help you:<br><br>📅 <b>Book</b> an appointment<br>🔄 <b>Reschedule</b> or cancel<br>❓ <b>Answer</b> questions about our services<br><br>How can I help you today?</div>
+  </div>
+  <div id="chat-quick">
+    <button class="chat-chip" onclick="askChip('I\'d like to book an appointment')">📅 Book appointment</button>
+    <button class="chat-chip" onclick="askChip('What services do you offer?')">Services</button>
+    <button class="chat-chip" onclick="askChip('What are your hours?')">Hours</button>
+    <button class="chat-chip" onclick="askChip('How do I contact you?')">Contact</button>
+    <button class="chat-chip" onclick="askChip('What should I bring to my first visit?')">First visit</button>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Ask me anything..." onkeydown="if(event.key==='Enter')sendMsg()" maxlength="500">
+    <button id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+var chatHistory = [];
+var chatApiBase = 'https://solid-rationally-monitor.ngrok-free.app';
+var chatBusy = false;
+var practiceContext = {"business_name": "Find everything you need.", "services": ["Manufacturing", "Security", "Bars", "Catering", "Construction", "Logistics", "Eagle Eye Security", "ShieldForce Protection", "NightWatch Security", "BuildRight Projects"], "phone": "031 555 1001", "email": "", "address": "", "hours": [], "practitioners": []};
+
+function toggleChat(){
+  var w=document.getElementById('chatbot-window');
+  w.classList.toggle('open');
+  document.getElementById('chatbot-btn').textContent=w.classList.contains('open')?'✕':'💬';
+  if(w.classList.contains('open'))document.getElementById('chat-input').focus();
+}
+
+function toggleMaximize(){
+  var w=document.getElementById('chatbot-window');
+  var btn=document.getElementById('chat-maximize');
+  w.classList.toggle('maximized');
+  btn.innerHTML=w.classList.contains('maximized')?'&#x2796;':'&#x26F6;';
+}
+
+function addMsg(from,text){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg '+(from==='user'?'chat-user':'chat-bot');
+  if(from==='user'){ d.textContent=text; }
+  else { d.innerHTML=text; }
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function showTyping(){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg chat-typing';
+  d.id='typing';
+  d.innerHTML='<span style="display:inline-flex;gap:4px;"><span style="width:6px;height:6px;background:#94a3b8;border-radius:50%;animation:bounce 1.4s infinite ease-in-out both;animation-delay:0s"></span><span style="width:6px;height:6px;background:#94a3b8;border-radius:50%;animation:bounce 1.4s infinite ease-in-out both;animation-delay:0.16s"></span><span style="width:6px;height:6px;background:#94a3b8;border-radius:50%;animation:bounce 1.4s infinite ease-in-out both;animation-delay:0.32s"></span></span>';
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+function hideTyping(){ var t=document.getElementById('typing'); if(t)t.remove(); }
+
+function sendMsg(){
+  if(chatBusy) return;
+  var inp=document.getElementById('chat-input');
+  var q=inp.value.trim();
+  if(!q)return;
+  addMsg('user',q);
+  inp.value='';
+  chatBusy=true;
+  document.getElementById('chat-send').disabled=true;
+  showTyping();
+
+  chatHistory.push({role:'user',content:q});
+
+  fetch(chatApiBase+'/api/chatbot',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({
+      domain: window.location.hostname || 'yebobusiness.co.za',
+      message: q,
+      conversation_history: chatHistory.slice(-10),
+      practice_context: practiceContext
+    })
+  })
+  .then(function(r){ return r.json(); })
+  .then(function(data){
+    hideTyping();
+    chatBusy=false;
+    document.getElementById('chat-send').disabled=false;
+    var reply = data.reply || 'Sorry, I couldn\'t process that. Please try again.';
+    addMsg('bot', reply);
+    chatHistory.push({role:'assistant',content:reply});
+    // If booking was made, hide quick chips and show success
+    if(data.booking_made){
+      var qc = document.getElementById('chat-quick');
+      if(qc) qc.style.display='none';
+    }
+  })
+  .catch(function(err){
+    hideTyping();
+    chatBusy=false;
+    document.getElementById('chat-send').disabled=false;
+    addMsg('bot','I\'m having trouble connecting right now. Please call us at 031 555 1001 for assistance.');
+    console.error('Chatbot error:',err);
+  });
+}
+
+function askChip(q){
+  document.getElementById('chat-input').value=q;
+  sendMsg();
+}
+</script>
+<style>@keyframes bounce{0%,80%,100%{transform:scale(0)}40%{transform:scale(1)}}</style>
+
+</body>
+</html>
